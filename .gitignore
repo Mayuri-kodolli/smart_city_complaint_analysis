@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+*.db
+.vscode/
+static/uploads/
+.*pkl
+.DS_Store
+Thumbs.db
